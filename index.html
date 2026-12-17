@@ -181,7 +181,11 @@
     font-weight: 600;
     text-align: center;
     padding: 24px;
-  }
+  } .portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
   .portrait-footer {
     border-top: 1px solid var(--line);
     padding: 15px 20px 14px;
@@ -607,7 +611,9 @@
 
         <div class="hero-visual">
           <div class="portrait-card">
-            <div class="portrait-frame" role="img" aria-label="Portrait of your LinkedIn growth partner">Portrait of your LinkedIn growth partner</div>
+           <div class="portrait-frame">
+    <img src="profile.jpg" alt="LinkedIn Growth Partner">
+</div>
             <div class="portrait-footer">
               <div>
                 <div class="portrait-name">[Your Client's Name]</div>
